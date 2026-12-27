@@ -1,0 +1,8 @@
+operation,count
+Original records,525
+Exact duplicates removed,25
+Records after duplicate removal,500
+Invalid dates after duplicate removal,10
+Missing unit prices after duplicate removal,8
+Quarantined records,17
+Accepted records,483

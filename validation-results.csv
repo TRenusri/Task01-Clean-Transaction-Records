@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Accepted and quarantined records reconcile; clean data has no invalid dates or missing prices.,"Accepted: 483, Quarantined: 17, Total: 500. No invalid dates or missing prices in accepted data.",PASS,Python output from Steps 13-14 and 18.
+T02,Missing or empty input,Empty input is recognized without processing records.,Empty DataFrame detected successfully.,PASS,Python output from Step 18.
+T03,Constraint violation,Invalid date and missing unit price records are quarantined.,2 of 2 synthetic invalid records identified for quarantine.,PASS,Python output from synthetic test in Step 18.
